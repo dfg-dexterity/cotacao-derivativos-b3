@@ -381,3 +381,66 @@ main {
     padding-inline: 16px;
   }
 }
+
+/* ===== Diálogo (planilha FW17) =====
+   Fundo e caixa vêm de .dxt-modal / .dxt-modal-box (dexterity.css); botões de .dxt-btn.
+   Aqui só o conteúdo desta tela. */
+.modal {
+  max-height: 100%;
+  overflow-y: auto;
+  font-size: 0.875rem;
+}
+
+.modal h2 {
+  margin: 0 0 12px;
+  font-size: 1.5rem;
+}
+
+.modal p {
+  margin: 0 0 12px;
+  line-height: 1.5;
+}
+
+.modal .campo {
+  margin-top: 4px;
+}
+
+.modal-familias {
+  margin: 16px 0;
+  border: 1px solid var(--dxt-line);
+  font-family: var(--dxt-font-mono);
+  font-size: 0.75rem;
+  color: var(--dxt-muted);
+}
+
+.modal-familias > div {
+  padding: 10px 12px;
+}
+
+.modal-familias > div + div {
+  border-top: 1px solid var(--dxt-line);
+}
+
+.modal-rotulo {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--dxt-acc-txt);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.modal-rotulo-sap {
+  color: var(--dxt-amarelo);
+}
+
+.modal-erro {
+  color: var(--b3-vermelho-txt);
+}
+
+.modal-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
