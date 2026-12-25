@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import Script from 'next/script';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -27,7 +28,13 @@ export default function LayoutRaiz({ children }: { children: React.ReactNode }) 
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        {/* Versão em inglês: só com ?lang=en no endereço (o português não carrega nada a mais). */}
+        <Script id="idioma-en" strategy="afterInteractive">
+          {`if (/[?&]lang=en(&|$)/.test(location.search)) { var s = document.createElement('script'); s.src = '/i18n-en.js'; s.onload = function () { window.DXT_I18N && window.DXT_I18N.iniciar(); }; document.head.appendChild(s); }`}
+        </Script>
+      </body>
     </html>
   );
 }

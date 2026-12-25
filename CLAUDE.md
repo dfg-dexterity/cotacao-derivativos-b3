@@ -108,3 +108,8 @@ Ela é a cópia canônica: este app **não** a consome — o estilo daqui vive e
   novo; qualquer deploy em projeto existente retorna 403. Fix definitivo: conectar
   o repositório GitHub ao projeto no painel do Vercel (Settings → Git) para deploy
   automático a cada push na `main`.
+
+## Versão em inglês
+
+Texto de interface novo ou alterado precisa do par em inglês no dicionário de `public/i18n-en.js` (carregado só com
+`?lang=en`; ver README › Versão em inglês). O cálculo não muda entre as línguas.
